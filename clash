@@ -63,10 +63,11 @@ proxies:
   - {name: 🇩🇪 德国|@ripaojiedian, server: de004.fjolskylduoryggisverndar.com, port: 443, type: anytls, password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00, udp: true, sni: de004.fjolskylduoryggisverndar.com, skip-cert-verify: true}
   - {name: 🇬🇧 英国|@ripaojiedian, server: gb002.fjolskylduoryggisverndar.com, port: 443, type: anytls, password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00, udp: true, sni: gb002.fjolskylduoryggisverndar.com, skip-cert-verify: true}
   - {name: 🇬🇧 英国2|@ripaojiedian, server: gb011.fjolskylduoryggisverndar.com, port: 443, type: anytls, password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00, udp: true, sni: gb011.fjolskylduoryggisverndar.com, skip-cert-verify: true}
-  - {name: 🇸🇬 新加坡|@ripaojiedian, server: sg001.fjolskylduoryggisverndar.com, port: 443, type: anytls, password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00, udp: true, sni: sg001.fjolskylduoryggisverndar.com, skip-cert-verify: true}
-  - {name: 🇺🇸 美国2|@ripaojiedian, server: us014.fjolskylduoryggisverndar.com, port: 443, type: anytls, password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00, udp: true, sni: us014.fjolskylduoryggisverndar.com, skip-cert-verify: true}
-  - {name: 🇺🇸 美国|@ripaojiedian, server: us010.fjolskylduoryggisverndar.com, port: 443, type: anytls, password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00, udp: true, sni: us010.fjolskylduoryggisverndar.com, skip-cert-verify: true}
-  - {name: 🇭🇰 香港|@ripaojiedian, server: hk002.fjolskylduoryggisverndar.com, port: 443, type: anytls, password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00, udp: true, sni: hk002.fjolskylduoryggisverndar.com, skip-cert-verify: true}
+  - {name: 🇭🇰 香港|@ripaojiedian, server: 216.236.51.62, port: 1891, type: vless, uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f, tls: true, tfo: false, skip-cert-verify: true, servername: senflarelink-node-ze0qm5.pages.dev, client-fingerprint: chrome, network: ws, ws-opts: {path: /, headers: {Host: senflarelink-node-ze0qm5.pages.dev}, v2ray-http-upgrade: false}, udp: true}
+  - {name: 🇰🇷 韩国|@ripaojiedian, server: 211.219.251.27, port: 18245, type: vless, uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f, tls: true, tfo: false, skip-cert-verify: true, servername: senflarelink-node-l0zzug.pages.dev, client-fingerprint: chrome, network: ws, ws-opts: {path: /, headers: {Host: senflarelink-node-l0zzug.pages.dev}, v2ray-http-upgrade: false}, udp: true}
+  - {name: 🇯🇵 日本|@ripaojiedian, server: 52.197.247.0, port: 443, type: vless, uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f, tls: true, tfo: false, skip-cert-verify: true, servername: senflarelink-node-4ov84o.pages.dev, client-fingerprint: chrome, network: ws, ws-opts: {path: /, headers: {Host: senflarelink-node-4ov84o.pages.dev}, v2ray-http-upgrade: false}, udp: true}
+  - {name: 🇹🇼 台湾1|@ripaojiedian, server: zhilegelian444.bpca2026.top, port: 443, type: trojan, password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0, sni: zhilegelian444.bpca2026.top, skip-cert-verify: true, udp: true}
+  - {name: 🇸🇬 新加坡|@ripaojiedian, server: 107.149.188.123, port: 443, type: vless, uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g, short-id: "d775f62d2182fd20"}, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -85,10 +86,11 @@ proxy-groups:
       - 🇩🇪 德国|@ripaojiedian
       - 🇬🇧 英国|@ripaojiedian
       - 🇬🇧 英国2|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇺🇸 美国2|@ripaojiedian
-      - 🇺🇸 美国|@ripaojiedian
       - 🇭🇰 香港|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇹🇼 台湾1|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -107,10 +109,11 @@ proxy-groups:
       - 🇩🇪 德国|@ripaojiedian
       - 🇬🇧 英国|@ripaojiedian
       - 🇬🇧 英国2|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇺🇸 美国2|@ripaojiedian
-      - 🇺🇸 美国|@ripaojiedian
       - 🇭🇰 香港|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇹🇼 台湾1|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
   - name: 🌍 国外媒体
     type: select
     proxies:
@@ -129,10 +132,11 @@ proxy-groups:
       - 🇩🇪 德国|@ripaojiedian
       - 🇬🇧 英国|@ripaojiedian
       - 🇬🇧 英国2|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇺🇸 美国2|@ripaojiedian
-      - 🇺🇸 美国|@ripaojiedian
       - 🇭🇰 香港|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇹🇼 台湾1|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
   - name: 📲 电报信息
     type: select
     proxies:
@@ -150,10 +154,11 @@ proxy-groups:
       - 🇩🇪 德国|@ripaojiedian
       - 🇬🇧 英国|@ripaojiedian
       - 🇬🇧 英国2|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇺🇸 美国2|@ripaojiedian
-      - 🇺🇸 美国|@ripaojiedian
       - 🇭🇰 香港|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇹🇼 台湾1|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
@@ -171,10 +176,11 @@ proxy-groups:
       - 🇩🇪 德国|@ripaojiedian
       - 🇬🇧 英国|@ripaojiedian
       - 🇬🇧 英国2|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇺🇸 美国2|@ripaojiedian
-      - 🇺🇸 美国|@ripaojiedian
       - 🇭🇰 香港|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇹🇼 台湾1|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
   - name: 🍎 苹果服务
     type: select
     proxies:
@@ -192,10 +198,11 @@ proxy-groups:
       - 🇩🇪 德国|@ripaojiedian
       - 🇬🇧 英国|@ripaojiedian
       - 🇬🇧 英国2|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇺🇸 美国2|@ripaojiedian
-      - 🇺🇸 美国|@ripaojiedian
       - 🇭🇰 香港|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇹🇼 台湾1|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
   - name: 📢 谷歌FCM
     type: select
     proxies:
@@ -214,10 +221,11 @@ proxy-groups:
       - 🇩🇪 德国|@ripaojiedian
       - 🇬🇧 英国|@ripaojiedian
       - 🇬🇧 英国2|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇺🇸 美国2|@ripaojiedian
-      - 🇺🇸 美国|@ripaojiedian
       - 🇭🇰 香港|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇹🇼 台湾1|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -252,10 +260,11 @@ proxy-groups:
       - 🇩🇪 德国|@ripaojiedian
       - 🇬🇧 英国|@ripaojiedian
       - 🇬🇧 英国2|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇺🇸 美国2|@ripaojiedian
-      - 🇺🇸 美国|@ripaojiedian
       - 🇭🇰 香港|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇹🇼 台湾1|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连
