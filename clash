@@ -66,10 +66,11 @@ proxies:
   - {name: 🇭🇰 香港|@ripaojiedian, server: 56481.df6h451rh.xin, port: 443, type: anytls, password: 2902c46c8493, client-fingerprint: chrome, udp: true, sni: images.ctfassets.net, skip-cert-verify: true}
   - {name: 🇯🇵 日本5|@ripaojiedian, server: 139.162.91.209, port: 443, type: vless, uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c, short-id: "83fcd6d1"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
   - {name: 🇯🇵 日本|@ripaojiedian, server: 139.162.91.235, port: 443, type: vless, uuid: df11261b-e25e-4dd5-8f41-752e00d53f00, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ, short-id: "04bc2d25"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
-  - {name: 🇹🇼 台湾4|@ripaojiedian, server: 136.176.200.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, client-fingerprint: chrome, udp: true}
-  - {name: 🇯🇵 日本6|@ripaojiedian, server: 163.8.44.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, client-fingerprint: chrome, udp: true}
-  - {name: 🇭🇰 香港3|@ripaojiedian, server: 87.83.171.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, client-fingerprint: chrome, udp: true}
   - {name: 🇭🇰 香港2|@ripaojiedian, server: 151.247.44.16, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5"}, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
+  - {name: 🇭🇰 香港3|@ripaojiedian, server: 191.223.39.92, port: 443, type: vless, uuid: 2d526093-4fbf-41aa-9cdd-34713ac568f1, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM, short-id: "c6b71ca78e0b8edf"}, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇸🇬 新加坡|@ripaojiedian, server: 178.83.114.88, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5"}, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
+  - {name: 🇯🇵 日本6|@ripaojiedian, server: 82.47.148.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇮🇳 印度|@ripaojiedian, server: 155.117.141.16, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5"}, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -91,10 +92,11 @@ proxy-groups:
       - 🇭🇰 香港|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
       - 🇯🇵 日本|@ripaojiedian
-      - 🇹🇼 台湾4|@ripaojiedian
-      - 🇯🇵 日本6|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇭🇰 香港2|@ripaojiedian
+      - 🇭🇰 香港3|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇮🇳 印度|@ripaojiedian
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -116,10 +118,11 @@ proxy-groups:
       - 🇭🇰 香港|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
       - 🇯🇵 日本|@ripaojiedian
-      - 🇹🇼 台湾4|@ripaojiedian
-      - 🇯🇵 日本6|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇭🇰 香港2|@ripaojiedian
+      - 🇭🇰 香港3|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇮🇳 印度|@ripaojiedian
   - name: 🌍 国外媒体
     type: select
     proxies:
@@ -141,10 +144,11 @@ proxy-groups:
       - 🇭🇰 香港|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
       - 🇯🇵 日本|@ripaojiedian
-      - 🇹🇼 台湾4|@ripaojiedian
-      - 🇯🇵 日本6|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇭🇰 香港2|@ripaojiedian
+      - 🇭🇰 香港3|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇮🇳 印度|@ripaojiedian
   - name: 📲 电报信息
     type: select
     proxies:
@@ -165,10 +169,11 @@ proxy-groups:
       - 🇭🇰 香港|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
       - 🇯🇵 日本|@ripaojiedian
-      - 🇹🇼 台湾4|@ripaojiedian
-      - 🇯🇵 日本6|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇭🇰 香港2|@ripaojiedian
+      - 🇭🇰 香港3|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇮🇳 印度|@ripaojiedian
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
@@ -189,10 +194,11 @@ proxy-groups:
       - 🇭🇰 香港|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
       - 🇯🇵 日本|@ripaojiedian
-      - 🇹🇼 台湾4|@ripaojiedian
-      - 🇯🇵 日本6|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇭🇰 香港2|@ripaojiedian
+      - 🇭🇰 香港3|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇮🇳 印度|@ripaojiedian
   - name: 🍎 苹果服务
     type: select
     proxies:
@@ -213,10 +219,11 @@ proxy-groups:
       - 🇭🇰 香港|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
       - 🇯🇵 日本|@ripaojiedian
-      - 🇹🇼 台湾4|@ripaojiedian
-      - 🇯🇵 日本6|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇭🇰 香港2|@ripaojiedian
+      - 🇭🇰 香港3|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇮🇳 印度|@ripaojiedian
   - name: 📢 谷歌FCM
     type: select
     proxies:
@@ -238,10 +245,11 @@ proxy-groups:
       - 🇭🇰 香港|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
       - 🇯🇵 日本|@ripaojiedian
-      - 🇹🇼 台湾4|@ripaojiedian
-      - 🇯🇵 日本6|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇭🇰 香港2|@ripaojiedian
+      - 🇭🇰 香港3|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇮🇳 印度|@ripaojiedian
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -279,10 +287,11 @@ proxy-groups:
       - 🇭🇰 香港|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
       - 🇯🇵 日本|@ripaojiedian
-      - 🇹🇼 台湾4|@ripaojiedian
-      - 🇯🇵 日本6|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇭🇰 香港2|@ripaojiedian
+      - 🇭🇰 香港3|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇮🇳 印度|@ripaojiedian
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连
