@@ -51,277 +51,189 @@ dns:
     ipcidr:
       - 240.0.0.0/4
 proxies:
-  - {name: 🇯🇵 日本3|@ripaojiedian, server: 139.162.91.182, port: 443, type: vless, uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU, short-id: "db1a5f5e"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
   - {name: 🇺🇸 美国|@ripaojiedian, server: 172.235.51.71, port: 443, type: vless, uuid: 3c17ead6-201a-4fba-8246-6327b911a1be, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8, short-id: "4bf84b30"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
-  - {name: 🇺🇸 美国5|@ripaojiedian, server: 38.106.19.247, port: 22301, type: trojan, password: fa44af33-4a12-4967-838a-23cbf2c1b21f, sni: qwec35.sadmartini.com, skip-cert-verify: true, udp: true}
-  - {name: 🇯🇵 日本|@ripaojiedian, server: 45.63.127.213, port: 443, type: vless, uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA, short-id: "b68f7194"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
   - {name: 🇺🇸 美国2|@ripaojiedian, server: 172.235.50.209, port: 443, type: vless, uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU, short-id: "0c2ca327"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
-  - {name: 🇩🇪 德国2|@ripaojiedian, server: 47.254.173.61, port: 443, type: vless, uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: 5i36yRZcBsvvqZgslhSdChRsbW-SVxwA4UEC-_5eKDc, short-id: "ed01ae834922b965"}, servername: www.ubuntu.com, client-fingerprint: chrome, network: tcp, udp: true}
   - {name: 🇺🇸 美国3|@ripaojiedian, server: 172.233.137.94, port: 443, type: vless, uuid: 12977668-4261-42cb-b781-46cfa7f91689, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU, short-id: "9ff1b261"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
-  - {name: 🇨🇦 加拿大|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0122, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇺🇸 美国1|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0391, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇯🇵 日本2|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0491, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇭🇰 香港2|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇯🇵 日本1|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0586, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇹🇼 台湾|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0556, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇷🇺 俄罗斯|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0223, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇸🇬 新加坡|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇻🇳 越南|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0616, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇭🇰 香港|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇬🇧 英国|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇫🇷 法国|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0289, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇩🇪 德国|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇰🇷 韩国|@ripaojiedian, server: prem-n1.go-cdn.dev, port: 34038, type: vless, uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0592, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, servername: prem.pythoncdn.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇭🇰 香港3|@ripaojiedian, server: 191.223.39.187, port: 443, type: vless, uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM, short-id: "c6b71ca78e0b8edf"}, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
   - {name: 🇯🇵 日本4|@ripaojiedian, server: 139.162.91.247, port: 443, type: vless, uuid: e7fed8d9-9f77-4057-a37c-c4e3c13f4d00, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: NmwbzVsKmWKf35Zdq82hIVfyvVgb10m9SpsELZm7v1Y, short-id: "3237556a"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
-  - {name: 🇯🇵 日本5|@ripaojiedian, server: 107.148.1.50, port: 443, type: vless, uuid: dd9e8ec4-fa5e-426e-99e9-ee3f873cb2cc, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y, short-id: "8cba9f8699227340"}, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇰🇷 韩国2|@ripaojiedian, server: 107.149.126.51, port: 443, type: vless, uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU, short-id: "bd4d01addd9e9d51"}, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇸🇬 新加坡2|@ripaojiedian, server: 107.149.188.208, port: 443, type: vless, uuid: ecf94f91-d273-44d6-aa61-b57b67668141, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g, short-id: "d775f62d2182fd20"}, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇸🇬 新加坡3|@ripaojiedian, server: 129.150.32.12, port: 20499, type: vless, uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: /, headers: {Host: 129.150.32.12}, v2ray-http-upgrade: false}, udp: true}
-  - {name: 🇹🇼 台湾2|@ripaojiedian, server: zhilegelian444.bpca2026.top, port: 443, type: trojan, password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc, sni: zhilegelian444.bpca2026.top, skip-cert-verify: true, network: ws, ws-opts: {path: /images, headers: {Host: zhilegelian444.bpca2026.top}}, udp: true}
-  - {name: 🇺🇸 美国4|@ripaojiedian, server: 151.101.1.242, port: 443, type: vless, uuid: d2285863-72f2-4ba5-8046-21f5066877ab, tls: true, tfo: false, skip-cert-verify: true, servername: anecdotal-part.video-streams.org, client-fingerprint: firefox, network: ws, ws-opts: {path: /ws, headers: {Host: anecdotal-part.video-streams.org}, v2ray-http-upgrade: false}, udp: true}
+  - {name: 🇯🇵 日本|@ripaojiedian, server: 45.76.207.73, port: 443, type: vless, uuid: 3783733f-8317-4d34-bee1-c600ce1033e5, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: T2AKMLLTuRYbJaUIpWOY3DXxUAZlHFttUtmtce_jdz4, short-id: "debe61d6"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
+  - {name: 🇯🇵 日本1|@ripaojiedian, server: 45.76.100.165, port: 443, type: vless, uuid: 53427844-5ef5-4030-abbf-ec359c61e81d, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A, short-id: "9dde1fdb"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
+  - {name: 🇯🇵 日本2|@ripaojiedian, server: 139.162.91.182, port: 443, type: vless, uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU, short-id: "db1a5f5e"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
+  - {name: 🇭🇰 香港|@ripaojiedian, server: 34.150.88.71, port: 30341, type: ss, cipher: chacha20-ietf-poly1305, password: 428873705822, udp: true}
+  - {name: 🇸🇬 新加坡|@ripaojiedian, server: 172.104.52.204, port: 30341, type: ss, cipher: chacha20-ietf-poly1305, password: 428873705822, udp: true}
+  - {name: 🇯🇵 日本3|@ripaojiedian, server: 139.162.90.40, port: 443, type: vless, uuid: 11e7d5a9-f018-45e7-8596-40310de58605, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: n9FxdAN2dj1T8ClBd79XEraxi_i9_KJuP-c89IAfujY, short-id: "d41fc650"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
+  - {name: 🇯🇵 日本5|@ripaojiedian, server: 139.162.116.131, port: 443, type: vless, uuid: 97fd035c-1158-47f4-bc36-3f90f4e907fd, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: ywZYALW85Ptx3MYoTUlwzJgClBnr4T-HyQfFpO-qmHU, short-id: "02c57647"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
+  - {name: 🇯🇵 日本6|@ripaojiedian, server: 107.148.1.50, port: 443, type: vless, uuid: d9ea0c5c-87d9-4975-84de-fd999eacd4c3, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y, short-id: "8cba9f8699227340"}, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇩🇪 德国|@ripaojiedian, server: a-3f5364904830.cuivert.ir, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo, udp: true}
+  - {name: 🇺🇸 美国1|@ripaojiedian, server: 172.235.58.87, port: 443, type: vless, uuid: 6df7893d-5ea1-4f88-80ef-d95c7e19f319, tls: true, tfo: false, skip-cert-verify: true, reality-opts: {public-key: sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg, short-id: "d9624900"}, servername: itunes.apple.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /ws, headers: {Host: itunes.apple.com}, v2ray-http-upgrade: false}, udp: true}
+  - {name: 🇭🇰 香港2|@ripaojiedian, server: 191.223.39.187, port: 443, type: vless, uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM, short-id: "c6b71ca78e0b8edf"}, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇰🇷 韩国|@ripaojiedian, server: 107.149.126.51, port: 443, type: vless, uuid: e13ff430-227d-4a6b-b890-20a0851699b9, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU, short-id: "bd4d01addd9e9d51"}, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇹🇼 台湾|@ripaojiedian, server: 104.192.82.52, port: 443, type: vless, uuid: f7a7f0a5-b321-4572-9e76-12d733d294fc, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M, short-id: "664f6c2dcbea3b3d"}, servername: www.apple.com, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇸🇬 新加坡2|@ripaojiedian, server: 107.149.188.208, port: 443, type: vless, uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g, short-id: "d775f62d2182fd20"}, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - 🇯🇵 日本3|@ripaojiedian
       - 🇺🇸 美国|@ripaojiedian
-      - 🇺🇸 美国5|@ripaojiedian
-      - 🇯🇵 日本|@ripaojiedian
       - 🇺🇸 美国2|@ripaojiedian
-      - 🇩🇪 德国2|@ripaojiedian
       - 🇺🇸 美国3|@ripaojiedian
-      - 🇨🇦 加拿大|@ripaojiedian
-      - 🇺🇸 美国1|@ripaojiedian
-      - 🇯🇵 日本2|@ripaojiedian
-      - 🇭🇰 香港2|@ripaojiedian
-      - 🇯🇵 日本1|@ripaojiedian
-      - 🇹🇼 台湾|@ripaojiedian
-      - 🇷🇺 俄罗斯|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇻🇳 越南|@ripaojiedian
-      - 🇭🇰 香港|@ripaojiedian
-      - 🇬🇧 英国|@ripaojiedian
-      - 🇫🇷 法国|@ripaojiedian
-      - 🇩🇪 德国|@ripaojiedian
-      - 🇰🇷 韩国|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇯🇵 日本4|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇯🇵 日本1|@ripaojiedian
+      - 🇯🇵 日本2|@ripaojiedian
+      - 🇭🇰 香港|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本3|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
-      - 🇰🇷 韩国2|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇩🇪 德国|@ripaojiedian
+      - 🇺🇸 美国1|@ripaojiedian
+      - 🇭🇰 香港2|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇹🇼 台湾|@ripaojiedian
       - 🇸🇬 新加坡2|@ripaojiedian
-      - 🇸🇬 新加坡3|@ripaojiedian
-      - 🇹🇼 台湾2|@ripaojiedian
-      - 🇺🇸 美国4|@ripaojiedian
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - 🇯🇵 日本3|@ripaojiedian
       - 🇺🇸 美国|@ripaojiedian
-      - 🇺🇸 美国5|@ripaojiedian
-      - 🇯🇵 日本|@ripaojiedian
       - 🇺🇸 美国2|@ripaojiedian
-      - 🇩🇪 德国2|@ripaojiedian
       - 🇺🇸 美国3|@ripaojiedian
-      - 🇨🇦 加拿大|@ripaojiedian
-      - 🇺🇸 美国1|@ripaojiedian
-      - 🇯🇵 日本2|@ripaojiedian
-      - 🇭🇰 香港2|@ripaojiedian
-      - 🇯🇵 日本1|@ripaojiedian
-      - 🇹🇼 台湾|@ripaojiedian
-      - 🇷🇺 俄罗斯|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇻🇳 越南|@ripaojiedian
-      - 🇭🇰 香港|@ripaojiedian
-      - 🇬🇧 英国|@ripaojiedian
-      - 🇫🇷 法国|@ripaojiedian
-      - 🇩🇪 德国|@ripaojiedian
-      - 🇰🇷 韩国|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇯🇵 日本4|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇯🇵 日本1|@ripaojiedian
+      - 🇯🇵 日本2|@ripaojiedian
+      - 🇭🇰 香港|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本3|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
-      - 🇰🇷 韩国2|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇩🇪 德国|@ripaojiedian
+      - 🇺🇸 美国1|@ripaojiedian
+      - 🇭🇰 香港2|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇹🇼 台湾|@ripaojiedian
       - 🇸🇬 新加坡2|@ripaojiedian
-      - 🇸🇬 新加坡3|@ripaojiedian
-      - 🇹🇼 台湾2|@ripaojiedian
-      - 🇺🇸 美国4|@ripaojiedian
   - name: 🌍 国外媒体
     type: select
     proxies:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇯🇵 日本3|@ripaojiedian
       - 🇺🇸 美国|@ripaojiedian
-      - 🇺🇸 美国5|@ripaojiedian
-      - 🇯🇵 日本|@ripaojiedian
       - 🇺🇸 美国2|@ripaojiedian
-      - 🇩🇪 德国2|@ripaojiedian
       - 🇺🇸 美国3|@ripaojiedian
-      - 🇨🇦 加拿大|@ripaojiedian
-      - 🇺🇸 美国1|@ripaojiedian
-      - 🇯🇵 日本2|@ripaojiedian
-      - 🇭🇰 香港2|@ripaojiedian
-      - 🇯🇵 日本1|@ripaojiedian
-      - 🇹🇼 台湾|@ripaojiedian
-      - 🇷🇺 俄罗斯|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇻🇳 越南|@ripaojiedian
-      - 🇭🇰 香港|@ripaojiedian
-      - 🇬🇧 英国|@ripaojiedian
-      - 🇫🇷 法国|@ripaojiedian
-      - 🇩🇪 德国|@ripaojiedian
-      - 🇰🇷 韩国|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇯🇵 日本4|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇯🇵 日本1|@ripaojiedian
+      - 🇯🇵 日本2|@ripaojiedian
+      - 🇭🇰 香港|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本3|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
-      - 🇰🇷 韩国2|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇩🇪 德国|@ripaojiedian
+      - 🇺🇸 美国1|@ripaojiedian
+      - 🇭🇰 香港2|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇹🇼 台湾|@ripaojiedian
       - 🇸🇬 新加坡2|@ripaojiedian
-      - 🇸🇬 新加坡3|@ripaojiedian
-      - 🇹🇼 台湾2|@ripaojiedian
-      - 🇺🇸 美国4|@ripaojiedian
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - 🇯🇵 日本3|@ripaojiedian
       - 🇺🇸 美国|@ripaojiedian
-      - 🇺🇸 美国5|@ripaojiedian
-      - 🇯🇵 日本|@ripaojiedian
       - 🇺🇸 美国2|@ripaojiedian
-      - 🇩🇪 德国2|@ripaojiedian
       - 🇺🇸 美国3|@ripaojiedian
-      - 🇨🇦 加拿大|@ripaojiedian
-      - 🇺🇸 美国1|@ripaojiedian
-      - 🇯🇵 日本2|@ripaojiedian
-      - 🇭🇰 香港2|@ripaojiedian
-      - 🇯🇵 日本1|@ripaojiedian
-      - 🇹🇼 台湾|@ripaojiedian
-      - 🇷🇺 俄罗斯|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇻🇳 越南|@ripaojiedian
-      - 🇭🇰 香港|@ripaojiedian
-      - 🇬🇧 英国|@ripaojiedian
-      - 🇫🇷 法国|@ripaojiedian
-      - 🇩🇪 德国|@ripaojiedian
-      - 🇰🇷 韩国|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇯🇵 日本4|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇯🇵 日本1|@ripaojiedian
+      - 🇯🇵 日本2|@ripaojiedian
+      - 🇭🇰 香港|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本3|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
-      - 🇰🇷 韩国2|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇩🇪 德国|@ripaojiedian
+      - 🇺🇸 美国1|@ripaojiedian
+      - 🇭🇰 香港2|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇹🇼 台湾|@ripaojiedian
       - 🇸🇬 新加坡2|@ripaojiedian
-      - 🇸🇬 新加坡3|@ripaojiedian
-      - 🇹🇼 台湾2|@ripaojiedian
-      - 🇺🇸 美国4|@ripaojiedian
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - 🇯🇵 日本3|@ripaojiedian
       - 🇺🇸 美国|@ripaojiedian
-      - 🇺🇸 美国5|@ripaojiedian
-      - 🇯🇵 日本|@ripaojiedian
       - 🇺🇸 美国2|@ripaojiedian
-      - 🇩🇪 德国2|@ripaojiedian
       - 🇺🇸 美国3|@ripaojiedian
-      - 🇨🇦 加拿大|@ripaojiedian
-      - 🇺🇸 美国1|@ripaojiedian
-      - 🇯🇵 日本2|@ripaojiedian
-      - 🇭🇰 香港2|@ripaojiedian
-      - 🇯🇵 日本1|@ripaojiedian
-      - 🇹🇼 台湾|@ripaojiedian
-      - 🇷🇺 俄罗斯|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇻🇳 越南|@ripaojiedian
-      - 🇭🇰 香港|@ripaojiedian
-      - 🇬🇧 英国|@ripaojiedian
-      - 🇫🇷 法国|@ripaojiedian
-      - 🇩🇪 德国|@ripaojiedian
-      - 🇰🇷 韩国|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇯🇵 日本4|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇯🇵 日本1|@ripaojiedian
+      - 🇯🇵 日本2|@ripaojiedian
+      - 🇭🇰 香港|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本3|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
-      - 🇰🇷 韩国2|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇩🇪 德国|@ripaojiedian
+      - 🇺🇸 美国1|@ripaojiedian
+      - 🇭🇰 香港2|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇹🇼 台湾|@ripaojiedian
       - 🇸🇬 新加坡2|@ripaojiedian
-      - 🇸🇬 新加坡3|@ripaojiedian
-      - 🇹🇼 台湾2|@ripaojiedian
-      - 🇺🇸 美国4|@ripaojiedian
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - 🇯🇵 日本3|@ripaojiedian
       - 🇺🇸 美国|@ripaojiedian
-      - 🇺🇸 美国5|@ripaojiedian
-      - 🇯🇵 日本|@ripaojiedian
       - 🇺🇸 美国2|@ripaojiedian
-      - 🇩🇪 德国2|@ripaojiedian
       - 🇺🇸 美国3|@ripaojiedian
-      - 🇨🇦 加拿大|@ripaojiedian
-      - 🇺🇸 美国1|@ripaojiedian
-      - 🇯🇵 日本2|@ripaojiedian
-      - 🇭🇰 香港2|@ripaojiedian
-      - 🇯🇵 日本1|@ripaojiedian
-      - 🇹🇼 台湾|@ripaojiedian
-      - 🇷🇺 俄罗斯|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇻🇳 越南|@ripaojiedian
-      - 🇭🇰 香港|@ripaojiedian
-      - 🇬🇧 英国|@ripaojiedian
-      - 🇫🇷 法国|@ripaojiedian
-      - 🇩🇪 德国|@ripaojiedian
-      - 🇰🇷 韩国|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇯🇵 日本4|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇯🇵 日本1|@ripaojiedian
+      - 🇯🇵 日本2|@ripaojiedian
+      - 🇭🇰 香港|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本3|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
-      - 🇰🇷 韩国2|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇩🇪 德国|@ripaojiedian
+      - 🇺🇸 美国1|@ripaojiedian
+      - 🇭🇰 香港2|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇹🇼 台湾|@ripaojiedian
       - 🇸🇬 新加坡2|@ripaojiedian
-      - 🇸🇬 新加坡3|@ripaojiedian
-      - 🇹🇼 台湾2|@ripaojiedian
-      - 🇺🇸 美国4|@ripaojiedian
   - name: 📢 谷歌FCM
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - 🇯🇵 日本3|@ripaojiedian
       - 🇺🇸 美国|@ripaojiedian
-      - 🇺🇸 美国5|@ripaojiedian
-      - 🇯🇵 日本|@ripaojiedian
       - 🇺🇸 美国2|@ripaojiedian
-      - 🇩🇪 德国2|@ripaojiedian
       - 🇺🇸 美国3|@ripaojiedian
-      - 🇨🇦 加拿大|@ripaojiedian
-      - 🇺🇸 美国1|@ripaojiedian
-      - 🇯🇵 日本2|@ripaojiedian
-      - 🇭🇰 香港2|@ripaojiedian
-      - 🇯🇵 日本1|@ripaojiedian
-      - 🇹🇼 台湾|@ripaojiedian
-      - 🇷🇺 俄罗斯|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇻🇳 越南|@ripaojiedian
-      - 🇭🇰 香港|@ripaojiedian
-      - 🇬🇧 英国|@ripaojiedian
-      - 🇫🇷 法国|@ripaojiedian
-      - 🇩🇪 德国|@ripaojiedian
-      - 🇰🇷 韩国|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇯🇵 日本4|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇯🇵 日本1|@ripaojiedian
+      - 🇯🇵 日本2|@ripaojiedian
+      - 🇭🇰 香港|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本3|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
-      - 🇰🇷 韩国2|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇩🇪 德国|@ripaojiedian
+      - 🇺🇸 美国1|@ripaojiedian
+      - 🇭🇰 香港2|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇹🇼 台湾|@ripaojiedian
       - 🇸🇬 新加坡2|@ripaojiedian
-      - 🇸🇬 新加坡3|@ripaojiedian
-      - 🇹🇼 台湾2|@ripaojiedian
-      - 🇺🇸 美国4|@ripaojiedian
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -344,35 +256,24 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - 🇯🇵 日本3|@ripaojiedian
       - 🇺🇸 美国|@ripaojiedian
-      - 🇺🇸 美国5|@ripaojiedian
-      - 🇯🇵 日本|@ripaojiedian
       - 🇺🇸 美国2|@ripaojiedian
-      - 🇩🇪 德国2|@ripaojiedian
       - 🇺🇸 美国3|@ripaojiedian
-      - 🇨🇦 加拿大|@ripaojiedian
-      - 🇺🇸 美国1|@ripaojiedian
-      - 🇯🇵 日本2|@ripaojiedian
-      - 🇭🇰 香港2|@ripaojiedian
-      - 🇯🇵 日本1|@ripaojiedian
-      - 🇹🇼 台湾|@ripaojiedian
-      - 🇷🇺 俄罗斯|@ripaojiedian
-      - 🇸🇬 新加坡|@ripaojiedian
-      - 🇻🇳 越南|@ripaojiedian
-      - 🇭🇰 香港|@ripaojiedian
-      - 🇬🇧 英国|@ripaojiedian
-      - 🇫🇷 法国|@ripaojiedian
-      - 🇩🇪 德国|@ripaojiedian
-      - 🇰🇷 韩国|@ripaojiedian
-      - 🇭🇰 香港3|@ripaojiedian
       - 🇯🇵 日本4|@ripaojiedian
+      - 🇯🇵 日本|@ripaojiedian
+      - 🇯🇵 日本1|@ripaojiedian
+      - 🇯🇵 日本2|@ripaojiedian
+      - 🇭🇰 香港|@ripaojiedian
+      - 🇸🇬 新加坡|@ripaojiedian
+      - 🇯🇵 日本3|@ripaojiedian
       - 🇯🇵 日本5|@ripaojiedian
-      - 🇰🇷 韩国2|@ripaojiedian
+      - 🇯🇵 日本6|@ripaojiedian
+      - 🇩🇪 德国|@ripaojiedian
+      - 🇺🇸 美国1|@ripaojiedian
+      - 🇭🇰 香港2|@ripaojiedian
+      - 🇰🇷 韩国|@ripaojiedian
+      - 🇹🇼 台湾|@ripaojiedian
       - 🇸🇬 新加坡2|@ripaojiedian
-      - 🇸🇬 新加坡3|@ripaojiedian
-      - 🇹🇼 台湾2|@ripaojiedian
-      - 🇺🇸 美国4|@ripaojiedian
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连
